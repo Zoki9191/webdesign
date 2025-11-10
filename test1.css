@@ -130,7 +130,7 @@ body {
   align-items: center;
   text-align: center;
   background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
-    url(/keyboard.jpg);
+    url(./keyboard.jpg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -181,7 +181,7 @@ body {
       rgba(32, 32, 32, 0.7),
       rgba(36, 36, 36, 0.8)
     ),
-    url(/webdesign.jpg);
+    url(./webdesign.jpg);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -255,7 +255,7 @@ body {
       rgba(156, 155, 155, 0.8),
       rgba(56, 56, 56, 0.9)
     ),
-    url(/design.jpg);
+    url(./design.jpg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
